@@ -40,6 +40,7 @@ yarn-error.log*
 
 # Package files
 dist-package/
+dist-packagefiles/
 dist-package.zip
 *.zip
 
